@@ -1,0 +1,2 @@
+./c03_downstream tau=60 fam=gamma cv=0.3,0.6,0.9,1.2 mu=25 seed=30 out=results/c14_sim_m30
+defaults applied: reps=64 ncyc=400000 hmax=0.5 burn=20 nboot=1000 seed=30 mu=25 w=5 Con=10

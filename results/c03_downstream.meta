@@ -1,0 +1,2 @@
+./c03_downstream
+defaults applied: reps=64 ncyc=400000 hmax=0.5 burn=20 nboot=1000 seed=1 mu=55 w=5 Con=10

@@ -1,0 +1,8 @@
+./r03_rd_kymograph
+settings: tag=csf_K20indep tau=60 d1=0.01 nb=40 n0=25 n1=25 every=8 zN=0.52 skip=5; record step 0.2635 s, Nd=101, rows=1424
+ref_x4=0.1984007
+var_pt_before=4.85556e-06
+var_pt_after=1.03249e-07
+var_ratio=0.0213
+sd_space_before=0.00247803
+sd_space_after=0.000345384

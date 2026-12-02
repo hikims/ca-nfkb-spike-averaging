@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this repository."
+title: "Code and numerical results for: Averaging of stochastic Ca2+ spike trains by a slow bounded signaling cascade: Mean input, integrated variability, and spatial filtering"
+abstract: "C++ programs, Python figure scripts and stored numerical results for the averaging theorem, the first-order correction of the stationary means and the reaction-diffusion version of a bounded feed-forward signaling cascade driven by stochastic Ca2+ spike trains, with the analysis of public HEK293 spike trains."
+authors:
+  - family-names: Kim
+    given-names: Minsoo
+    affiliation: "Major of Data Science, Korea Maritime & Ocean University, Busan, Republic of Korea"
+    orcid: "https://orcid.org/0009-0003-6939-2364"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/hikims/ca-nfkb-spike-averaging"
+keywords:
+  - calcium signaling
+  - averaging
+  - renewal process
+  - NF-kappaB
+  - reaction-diffusion
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kim
+      given-names: Minsoo
+  title: "Averaging of stochastic Ca2+ spike trains by a slow bounded signaling cascade: Mean input, integrated variability, and spatial filtering"
+  status: in-preparation
+  year: 2026

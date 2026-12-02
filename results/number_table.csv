@@ -1,0 +1,182 @@
+key,value,definition
+c02_gamma_ratio_tau30,0.840-0.949,"exact/first-order, excess vs periodic, gamma, cv 0.2-1"
+c02_gamma_ratio_tau60,0.919-0.985,"exact/first-order, excess vs periodic, gamma, cv 0.2-1"
+c02_gamma_ratio_tau300,0.983-0.999,"exact/first-order, excess vs periodic, gamma, cv 0.2-1"
+c02_gamma_ratio_tau1800,0.997-1.000,"exact/first-order, excess vs periodic, gamma, cv 0.2-1"
+c02_mc_max_replicate_err_pct,0.302,largest single-replicate |MC/Lemma1-1| (%)
+c02_mc_max_abs_z,2.26,max |mean/SE| over MC groups
+c02_mc_reps,16,replicates per MC group
+c03_abs_cv_ratio_tau60,0.903-1.172,"abs_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_abs_cv_ratio_tau120,0.943-1.087,"abs_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_abs_cv_ratio_tau300,0.975-1.035,"abs_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_abs_cv_ratio_tau600,0.986-1.018,"abs_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_exc_cv_ratio_tau60,0.856-1.067,"exc_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_exc_cv_ratio_tau120,0.919-1.035,"exc_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_exc_cv_ratio_tau300,0.965-1.013,"exc_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_exc_cv_ratio_tau600,0.982-1.007,"exc_cv/pred, nodes 1-7, all families, cv 0.5/1"
+c03_p65_abs_ratio_tau60,1.010-1.115,p65 abs_cv/pred
+c03_p65_abs_ratio_tau120,1.008-1.058,p65 abs_cv/pred
+c03_p65_abs_ratio_tau300,1.004-1.023,p65 abs_cv/pred
+c03_p65_abs_ratio_tau600,1.001-1.015,p65 abs_cv/pred
+c03_t2res_spread_median,0.042,relative spread of tau^2*(abs_cv-pred) over tau=60..300
+c03_t2res_spread_p90,0.236,90th percentile of that spread
+c03_se_reduction_median,15.8,"abs_raw_se/abs_cv_se, nodes 1-7"
+c03_profile_CaS,pred -1.50 / sim -1.47,"% at tau=60, gamma cv=1"
+c03_profile_TAK1_TAB,pred -2.44 / sim -2.40,"% at tau=60, gamma cv=1"
+c03_profile_NEMO_IKK,pred -2.59 / sim -2.56,"% at tau=60, gamma cv=1"
+c03_profile_p50_p65,pred -2.06 / sim -2.10,"% at tau=60, gamma cv=1"
+c03_profile_Phenotype_can,pred -0.45 / sim -0.47,"% at tau=60, gamma cv=1"
+c03_run,defaults applied: reps=64 ncyc=400000 hmax=0.5 burn=20 nboot=1000 seed=1 mu=55 w=5 Con=10,settings of the c03 run
+c01_sigma0_maxabs_pct_tau_max,0.043,"max |rel| all nodes/inputs, sigma=0, tau=1800"
+c01_sigma_noise_range_pct,-0.078 to 0.094,"sigma=0.01, tau max, all nodes"
+c01_sigma_noise_max_z,1.26,"max |rel/SE|, sigma=0.01, tau max"
+c01_rate_sigH0,82.0,"spikes per hour (upward crossings of C=1, whole trace)"
+c01_rate_sigH0.05,77.4,"spikes per hour (upward crossings of C=1, whole trace)"
+c01_rate_sigH0.09,74.7,"spikes per hour (upward crossings of C=1, whole trace)"
+c05_slope_gamma_cv0.5,-0.519,"log-log slope, tau>=240"
+c05_slope_gamma_cv1,-0.491,"log-log slope, tau>=240"
+c05_slope_invgauss_cv0.5,-0.524,"log-log slope, tau>=240"
+c05_slope_invgauss_cv1,-0.465,"log-log slope, tau>=240"
+c05_slope_periodic_cv0,-0.996,"log-log slope, tau>=240"
+c05_err_over_U,0.63-1.00,"E sup|y-ybar| / E sup|U|, all cases"
+c06_var_components_tau60,"Var(A) 96.49, Var(B) 0.15, 2Cov(A,B) 3.36 (% of Var(A+B))","A = log x*(ubar), B = log(1 + c/tau); renewal zero-baseline surrogate, CV<=1 segments"
+c06_median_abs_first_pct_tau60,0.140,median |c_4/tau| (%)
+c06_var_components_tau300,"Var(A) 99.31, Var(B) 0.01, 2Cov(A,B) 0.68 (% of Var(A+B))","A = log x*(ubar), B = log(1 + c/tau); renewal zero-baseline surrogate, CV<=1 segments"
+c06_median_abs_first_pct_tau300,0.028,median |c_4/tau| (%)
+c07_split_cv0.24,"rate -0.55, load 0.07, irreg -0.04, total -0.52","% change of p65, tau=60, measured ubar and Du"
+c07_split_cv0.68,"rate -1.96, load 0.07, irreg -0.49, total -2.38","% change of p65, tau=60, measured ubar and Du"
+c07_det_ubar_base_q,"ubar 0.0712, u_base 0.0312, q 1.764 s, 81.6 spikes/h",deterministic CSF train
+c07_Du_sigH0.05,"measured 0.0141, zero-baseline formula 0.0321","fluctuation intensity, CV 0.38"
+c09_rho_detrended,"0.17, 0.15, 0.11, 0.09, 0.05","pooled ISI serial correlation, lags 1-5"
+c09_R5_detrended,"2.16 [1.75, 2.54]",R_5 = 1 + 2 sum_{k<=5} rho_k
+c09_rho_raw,"0.35, 0.35, 0.31, 0.29, 0.26","pooled ISI serial correlation, lags 1-5"
+c09_R5_raw,"4.11 [3.37, 4.79]",R_5 = 1 + 2 sum_{k<=5} rho_k
+c06_var_components_tau60_R2.2,"Var(A) 92.09, Var(B) 0.73, 2Cov(A,B) 7.18 (% of Var(A+B)); median |corr| 0.31%",sensitivity scenario: Du multiplied by a uniform factor R
+c06_var_components_tau60_R4,"Var(A) 85.13, Var(B) 2.47, 2Cov(A,B) 12.40 (% of Var(A+B)); median |corr| 0.56%",sensitivity scenario: Du multiplied by a uniform factor R
+c06_var_components_tau300_R2.2,"Var(A) 98.47, Var(B) 0.03, 2Cov(A,B) 1.50 (% of Var(A+B)); median |corr| 0.06%",sensitivity scenario: Du multiplied by a uniform factor R
+c06_var_components_tau300_R4,"Var(A) 97.20, Var(B) 0.10, 2Cov(A,B) 2.70 (% of Var(A+B)); median |corr| 0.11%",sensitivity scenario: Du multiplied by a uniform factor R
+c10_waveform_slope,-2.003 to -1.985,"log-log slope of |waveform - square| vs tau, nodes 0 and 4"
+c10_waveform_frac_tau60,1.10%,max |waveform difference| / |first-order term| at tau=60
+c10_C_sigT27.5,"sim -0.139 +- 0.004, pred -0.127 (%), Du 0.0049","p65, tau=60"
+c10_C_sigT55,"sim -0.495 +- 0.007, pred -0.508 (%), Du 0.0195","p65, tau=60"
+c10_D1_sigT110,"sim -4.243 +- 0.019, pred -4.127 (%), Du 0.1588","p65, tau=60"
+c10_D2_sigT110,"sim -3.722 +- 0.025, pred -3.752 (%), Du 0.0397","p65, tau=60"
+c10_skew_p65_tau60,"gamma: -2.099, invgauss: -2.073, lognormal: -2.070; pred -2.064 (%)","families at equal (ubar, Du)"
+c08_key_ratio_tau60,0.971-1.273 (max|z| all entries 47.8),"tau*Cov sim / Lyapunov, entries 00,11,44,77,21,43"
+c08_key_ratio_tau120,0.986-1.121 (max|z| all entries 21.4),"tau*Cov sim / Lyapunov, entries 00,11,44,77,21,43"
+c08_key_ratio_tau300,0.994-1.036 (max|z| all entries 7.6),"tau*Cov sim / Lyapunov, entries 00,11,44,77,21,43"
+c08_key_ratio_tau600,0.992-1.008 (max|z| all entries 2.9),"tau*Cov sim / Lyapunov, entries 00,11,44,77,21,43"
+c08_key_ratio_tau1200,0.988-0.993 (max|z| all entries 2.5),"tau*Cov sim / Lyapunov, entries 00,11,44,77,21,43"
+rd_det_input,"ISI 44.1-44.1 s, CV 0.00-0.00, corr with centre: median 1.00",spatial CSF model record
+rd_det_p65_tau60,"sup err 0.011%, nucleus err +0.011 to +0.011%, tau*Var(point) d=0: 0.00e-4, d=0.1: 0.00e-4",counting error over d and variance filtering
+rd_det_p65_tau300,"sup err 0.002%, nucleus err +0.002 to +0.002%, tau*Var(point) d=0: 0.00e-4, d=0.1: 0.00e-4",counting error over d and variance filtering
+rd_K1_input,"ISI 47.2-47.2 s, CV 0.39-0.39, corr with centre: median 1.00",spatial CSF model record
+rd_K1_p65_tau60,"sup err 0.102%, nucleus err -0.102 to -0.102%, tau*Var(point) d=0: 1.94e-4, d=0.1: 1.94e-4",counting error over d and variance filtering
+rd_K1_p65_tau300,"sup err 0.002%, nucleus err -0.002 to -0.002%, tau*Var(point) d=0: 0.77e-4, d=0.1: 0.77e-4",counting error over d and variance filtering
+rd_K20wave_input,"ISI 35.3-35.4 s, CV 0.13-0.13, corr with centre: median 0.97",spatial CSF model record
+rd_K20wave_p65_tau60,"sup err 0.100%, nucleus err -0.026 to +0.004%, tau*Var(point) d=0: 0.25e-4, d=0.1: 0.18e-4",counting error over d and variance filtering
+rd_K20wave_p65_tau300,"sup err 0.059%, nucleus err +0.005 to +0.009%, tau*Var(point) d=0: 0.12e-4, d=0.1: 0.05e-4",counting error over d and variance filtering
+rd_K20mid_input,"ISI 26.0-34.4 s, CV 0.34-0.41, corr with centre: median 0.03",spatial CSF model record
+rd_K20mid_p65_tau60,"sup err 0.529%, nucleus err -0.179 to -0.108%, tau*Var(point) d=0: 2.33e-4, d=0.1: 0.35e-4",counting error over d and variance filtering
+rd_K20mid_p65_tau300,"sup err 0.247%, nucleus err +0.001 to +0.018%, tau*Var(point) d=0: 2.08e-4, d=0.1: 0.05e-4",counting error over d and variance filtering
+rd_K20indep_input,"ISI 46.3-47.5 s, CV 0.36-0.39, corr with centre: median 0.00",spatial CSF model record
+rd_K20indep_p65_tau60,"sup err 0.563%, nucleus err -0.180 to -0.070%, tau*Var(point) d=0: 4.03e-4, d=0.1: 0.31e-4",counting error over d and variance filtering
+rd_K20indep_p65_tau300,"sup err 0.272%, nucleus err -0.006 to +0.017%, tau*Var(point) d=0: 3.19e-4, d=0.1: 0.04e-4",counting error over d and variance filtering
+r02_mean_ratio_tau60,0.981-1.058,"domain-mean correction sim/pred, nodes 1-7, all d"
+r02_var_ratio_tau60,0.979-1.276,"tau*Var sim/pred, nodes 1-7, all d"
+r02_mean_ratio_tau120,0.990-1.028,"domain-mean correction sim/pred, nodes 1-7, all d"
+r02_var_ratio_tau120,0.987-1.126,"tau*Var sim/pred, nodes 1-7, all d"
+r02_mean_ratio_tau300,0.997-1.011,"domain-mean correction sim/pred, nodes 1-7, all d"
+r02_var_ratio_tau300,0.993-1.048,"tau*Var sim/pred, nodes 1-7, all d"
+r02_p65_vs_d,d=0: pred -2.06 / sim -2.10; d=0.0001: pred -1.58 / sim -1.59; d=0.001: pred -1.23 / sim -1.23; d=0.01: pred -1.04 / sim -1.03; d=0.1: pred -0.97 / sim -0.96,"p65 correction (%), tau=60, K=20; well-mixed -2.06"
+r02_run,settings: K=20 Nd=101 fam=gamma cv=1 mu=55 w=5 Con=10 reps=32 ncyc=60000 h=1 burn=20 zN=0.52 wN=0.1 nboot=1000 seed=5; ub=0.039683 Du=0.079391,settings
+c11_base,"tau=60: timing -2.04 (pred -2.06), periodic vs all-slow -0.06, half rate -27.5; tau=300: timing -0.41 (pred -0.41), periodic vs all-slow -0.00, half rate -27.4","p65 (%), gamma cv=1"
+c11_fastCaS_0.3,"tau=60: timing -3.91 (pred -4.56), periodic vs all-slow -0.64, half rate -28.3; tau=300: timing -0.89 (pred -0.91), periodic vs all-slow -0.03, half rate -27.5","p65 (%), gamma cv=1"
+c11_fastCaS_0.1,"tau=60: timing -5.23 (pred -10.72), periodic vs all-slow -4.62, half rate -31.3; tau=300: timing -1.88 (pred -2.14), periodic vs all-slow -0.23, half rate -27.8","p65 (%), gamma cv=1"
+c11_fastCaS_0.03,"tau=60: timing -3.16 (pred -31.77), periodic vs all-slow -18.66, half rate -35.4; tau=300: timing -3.62 (pred -6.35), periodic vs all-slow -2.33, half rate -29.9","p65 (%), gamma cv=1"
+c11_fastCaS_0.01,"tau=60: timing -1.60 (pred -91.75), periodic vs all-slow -31.80, half rate -38.3; tau=300: timing -2.90 (pred -18.35), periodic vs all-slow -11.67, half rate -33.6","p65 (%), gamma cv=1"
+c11_fastIKK_0.1,"tau=60: timing -2.22 (pred -2.23), periodic vs all-slow -0.06, half rate -27.5; tau=300: timing -0.45 (pred -0.45), periodic vs all-slow -0.00, half rate -27.4","p65 (%), gamma cv=1"
+c11_slowOut_10,"tau=60: timing -2.04 (pred -2.06), periodic vs all-slow -0.06, half rate -27.5; tau=300: timing -0.41 (pred -0.41), periodic vs all-slow -0.00, half rate -27.4","p65 (%), gamma cv=1"
+c11_fb_5,"tau=60: timing -1.93 (pred -1.95), periodic vs all-slow -0.06, half rate -25.9; tau=300: timing -0.39 (pred -0.39), periodic vs all-slow -0.00, half rate -25.8","p65 (%), gamma cv=1"
+c11_fbloop_20,"tau=60: timing -2.10 (pred -2.14), periodic vs all-slow -0.06, half rate -28.7; tau=300: timing -0.43 (pred -0.43), periodic vs all-slow -0.00, half rate -28.6","p65 (%), gamma cv=1"
+c11_max_timing_p65,5.23% (fastCaS_0.1),largest |timing effect| over variants and tau
+c11_alpha_range,-0.0096 to -0.0965,spectral abscissa estimates (all negative = stable)
+c12_a0.5_cvw0.5_lam-0.8_R,0.605,"R = sigma_inf^2/Var(T), hidden Markov off-intervals a:cvw:lam"
+c12_a0.5_cvw0.5_lam-0.8_p65_tau60,"sim -0.8049 +- 0.0005, pred -0.7022, renewal-only -1.1608 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam-0.8_p65_tau600,"sim -0.0710 +- 0.0001, pred -0.0702, renewal-only -0.1161 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam-0.8_p65_tau2400,"sim -0.0177 +- 0.0002, pred -0.0176, renewal-only -0.0290 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam-0.8_ratio_tau600,1.010-1.028,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam-0.8_ratio_tau2400,1.002-1.007,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam0_R,1.000,"R = sigma_inf^2/Var(T), hidden Markov off-intervals a:cvw:lam"
+c12_a0.5_cvw0.5_lam0_p65_tau60,"sim -1.2138 +- 0.0008, pred -1.1608, renewal-only -1.1608 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0_p65_tau600,"sim -0.1161 +- 0.0003, pred -0.1161, renewal-only -0.1161 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0_p65_tau2400,"sim -0.0289 +- 0.0003, pred -0.0290, renewal-only -0.0290 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0_ratio_tau600,1.000-1.007,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam0_ratio_tau2400,0.992-1.001,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam0.8_R,4.556,"R = sigma_inf^2/Var(T), hidden Markov off-intervals a:cvw:lam"
+c12_a0.5_cvw0.5_lam0.8_p65_tau60,"sim -3.1656 +- 0.0019, pred -5.2881, renewal-only -1.1608 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0.8_p65_tau600,"sim -0.4920 +- 0.0010, pred -0.5288, renewal-only -0.1161 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0.8_p65_tau2400,"sim -0.1305 +- 0.0009, pred -0.1322, renewal-only -0.0290 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0.8_ratio_tau600,0.884-0.941,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam0.8_ratio_tau2400,0.974-0.990,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam0.9_R,9.000,"R = sigma_inf^2/Var(T), hidden Markov off-intervals a:cvw:lam"
+c12_a0.5_cvw0.5_lam0.9_p65_tau60,"sim -4.0738 +- 0.0020, pred -10.4473, renewal-only -1.1608 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0.9_p65_tau600,"sim -0.8958 +- 0.0019, pred -1.0447, renewal-only -0.1161 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0.9_p65_tau2400,"sim -0.2523 +- 0.0010, pred -0.2612, renewal-only -0.0290 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.5_cvw0.5_lam0.9_ratio_tau600,0.773-0.878,"abs_cv/pred, range over nodes 0-7"
+c12_a0.5_cvw0.5_lam0.9_ratio_tau2400,0.937-0.972,"abs_cv/pred, range over nodes 0-7"
+c12_a0.27_cvw0.5_lam0.8_R,2.710,"R = sigma_inf^2/Var(T), hidden Markov off-intervals a:cvw:lam"
+c12_a0.27_cvw0.5_lam0.8_p65_tau60,"sim -1.3335 +- 0.0009, pred -1.9075, renewal-only -0.7040 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.27_cvw0.5_lam0.8_p65_tau600,"sim -0.1809 +- 0.0004, pred -0.1907, renewal-only -0.0704 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.27_cvw0.5_lam0.8_p65_tau2400,"sim -0.0474 +- 0.0003, pred -0.0477, renewal-only -0.0176 (%)","p65: abs_cv +- bootstrap SE, pred (sigma_inf^2), pred_ren (Var(T))"
+c12_a0.27_cvw0.5_lam0.8_ratio_tau600,0.898-0.957,"abs_cv/pred, range over nodes 0-7"
+c12_a0.27_cvw0.5_lam0.8_ratio_tau2400,0.988-0.994,"abs_cv/pred, range over nodes 0-7"
+c07_first_order_sigH0.05_tau60,"-0.1164 % (ubar 0.0692, Du 0.0141)","p65, Theorem 2 with (ubar, Du) measured on the c07 trace; the simulated -0.102 % (rd_K1_p65_tau60) is a different record"
+c07_baseline_share_det,43.8 %,"u_base/ubar, deterministic train; u_base = mean of u while C < 0.5 (reference baseline)"
+c06_segments,"196 total, 190 with CV <= 1",HEK293 segments in the surrogate calculation
+c09_segments,"196 segments, median 22 spikes",HEK293 segments (>= 10 spikes)
+c09_synth_a0,"true R 1.00 (R_5 1.00): estimated R_5 detrended 1.00 [0.91, 1.09]; raw 0.97 [0.87, 1.08]",calibration of the pooled estimator on synthetic trains (synth=1 syn_cv=0.3)
+c09_synth_a02,"true R 2.54 (R_5 2.03): estimated R_5 detrended 1.43 [1.28, 1.58]; raw 1.61 [1.42, 1.79]",calibration of the pooled estimator on synthetic trains (synth=1 syn_cv=0.3)
+c09_synth_a03,"true R 4.27 (R_5 2.82): estimated R_5 detrended 1.72 [1.50, 1.92]; raw 2.06 [1.83, 2.29]",calibration of the pooled estimator on synthetic trains (synth=1 syn_cv=0.3)
+c12_sim_over_renewal_tau_max,"0.5:-0.8 -> 0.61 (R 0.605), 0.5:0 -> 1.00 (R 1.000), 0.5:0.8 -> 4.50 (R 4.556), 0.5:0.9 -> 8.69 (R 9.000), 0.27:0.8 -> 2.69 (R 2.710)","p65 abs_cv/pred_ren at tau=2400 s, cases a:lam"
+c12_check_h025,"max |change of abs_cv/pred| 0.0034, max |z| 2.07 (4 cells, all nodes)","c12 sensitivity check, hmax=0.25 against the default run"
+c12_check_ncyc,"max |change of abs_cv/pred| 0.0014, max |z| 0.69 (1 cells, all nodes)","c12 sensitivity check, ncyc=8e5 against the default run"
+c13_rho_by_degree,"degree 0: 0.349, 0.346, 0.311, 0.287, 0.263; degree 1: 0.168, 0.154, 0.112, 0.088, 0.055; degree 2: 0.103, 0.093, 0.061, 0.055, 0.032; degree 3: 0.073, 0.069, 0.039, 0.044, 0.021","HEK293 pooled bias-corrected ISI correlation, lags 1-5, after removing a polynomial trend of degree 0-3 (all segments)"
+c13_rho1_by_degree,"degree 1: 0.168 [0.120, 0.219]; degree 2: 0.103 [0.061, 0.149]; degree 3: 0.073 [0.032, 0.118]",lag-1 correlation with 95 % segment bootstrap
+c13_R5_by_degree,"degree 1: 2.16 [1.76, 2.57]; degree 2: 1.69 [1.40, 2.01]; degree 3: 1.49 [1.21, 1.79]",R_5 = 1 + 2 sum_{k<=5} rho_k
+c13_rho1_short,"degree 1: 0.078 [0.022, 0.130]; degree 2: 0.023 [-0.021, 0.068]; degree 3: 0.008 [-0.026, 0.043]; R5 degree 1: 1.16 [1.01, 1.32]; 104 segments",the same for the short segments (short: at most 22 spikes)
+c13_rho1_long,"degree 1: 0.197 [0.133, 0.258]; degree 2: 0.128 [0.072, 0.182]; degree 3: 0.093 [0.039, 0.145]; R5 degree 1: 2.43 [1.96, 2.89]; 92 segments",the same for the long segments (short: at most 22 spikes)
+c13_dstat,"+0.012 [-0.008, +0.032]; families: ren -0.000, fast:0.1 +0.045, fast:0.2 +0.091, fast:0.3 +0.138, slow:0.5:0.8 +0.063, slow:0.5:0.95 +0.022, sin:0.6:2 +0.021",lag-1 correlation of the first differences of the ISIs minus its permutation mean; it equals (rho_1 - rho_2)/(2 (1 - rho_1)) and is little affected by a smooth trend
+c13_fit,ren 0.002/0.002; fast:0.1 0.002/0.002; fast:0.2 0.002/0.002; fast:0.3 0.002/0.002; slow:0.3:0.8 0.002/0.002; slow:0.5:0.8 0.002/0.002; slow:0.5:0.9 0.002/0.005; slow:0.4:0.95 0.002/0.005; slow:0.5:0.95 0.060/0.132; slow:0.6:0.95 0.015/0.035; slow:0.5:0.97 0.002/0.015; slow:0.7:0.97 0.020/0.035; sin:0.6:1 0.002/0.002; sin:0.8:1 0.002/0.002; sin:0.6:2 0.132/0.025; sin:0.7:2 0.097/0.007; sin:0.6:3 0.010/0.002; exp:0.75 0.002/0.002; exp:1 0.002/0.002; per:0.6:15:60 0.005/0.015; per:0.7:20:80 0.005/0.005; per:0.7:30:120 0.002/0.002,"goodness of fit of the synthetic families to the data profile: p_emp / p2_emp (length split); 800 realisations each, half for the moments and half for the reference distribution; smallest possible value 0.0025"
+c13_fit_not_rejected,slow:0.5:0.95,families with both p values at least 0.05
+c13_boot_train,"rho1 degree 1 [+0.118, +0.219]; rho1 degree 2 [+0.059, +0.147]; rho1 degree 3 [+0.030, +0.116]; dstat [-0.008, +0.031]",95 % intervals of the c13 statistics with a bootstrap over trains instead of segments (./c13_hek_drift nrep=0 boot=train)
+c13_boot_record,"rho1 degree 1 [+0.099, +0.238]; rho1 degree 2 [+0.036, +0.173]; rho1 degree 3 [+0.010, +0.145]; dstat [-0.017, +0.045]",95 % intervals of the c13 statistics with a bootstrap over records instead of segments (./c13_hek_drift nrep=0 boot=record)
+c13_short_long_families,"fast:0.2: short 0.131, long 0.172; slow:0.5:0.95: short 0.052, long 0.202; sin:0.6:2: short 0.144, long 0.162",pooled rho_1 (degree 1) returned by the estimator for synthetic families in the short and the long segments
+c12_hek_slow,"tau 60: sim -0.424 %, renewal -0.082 %, asymptotic -1.641 %, quasi-static -0.394 %; tau 300: sim -0.193 %, renewal -0.016 %, asymptotic -0.328 %, quasi-static -0.394 %; tau 1200: sim -0.070 %, renewal -0.004 %, asymptotic -0.082 %, quasi-static -0.394 %; tau 4800: sim -0.020 %, renewal -0.001 %, asymptotic -0.021 %, quasi-static -0.394 %; tau 19200: sim -0.006 %, renewal -0.000 %, asymptotic -0.005 %, quasi-static -0.394 %; R 19.9, correlation time 1200 s","p50/p65 shift relative to x*(ubar), case a:cvw:lam = 0.141:0.14:0.95 (c12_nonrenewal, out=results/c12_hek_slow)"
+c12_hek_slow_control,"tau 60: sim -0.142 %, renewal -0.082 %, asymptotic -0.082 %, quasi-static -0.394 %; tau 300: sim -0.019 %, renewal -0.016 %, asymptotic -0.016 %, quasi-static -0.394 %; tau 1200: sim -0.004 %, renewal -0.004 %, asymptotic -0.004 %, quasi-static -0.394 %; tau 4800: sim -0.001 %, renewal -0.001 %, asymptotic -0.001 %, quasi-static -0.394 %; tau 19200: sim -0.000 %, renewal -0.000 %, asymptotic -0.000 %, quasi-static -0.394 %; R 1.0, correlation time 60 s","p50/p65 shift relative to x*(ubar), case a:cvw:lam = 0.141:0.14:0 (c12_nonrenewal, out=results/c12_hek_slow)"
+c14_grid,"m = 30, 45, 60, 90, 120, 180, 240 s; cycle CV = 0.25, 0.50, 0.75, 1.00","simulated points of the map (gamma intervals, tau = 60 s, runs of c03_downstream; scripts/run_c14_sims.sh)"
+c14_timing_ratio_all,0.886-1.007,"p50/p65 timing effect (irregular against periodic train, exc_cv) / first-order prediction"
+c14_timing_ratio_m_le_60,0.988-1.007,"p50/p65 timing effect (irregular against periodic train, exc_cv) / first-order prediction"
+c14_timing_ratio_m_le_120,0.947-1.007,"p50/p65 timing effect (irregular against periodic train, exc_cv) / first-order prediction"
+c14_timing_ratio_m_ge_180,0.886-1.004,"p50/p65 timing effect (irregular against periodic train, exc_cv) / first-order prediction"
+c14_timing_worst,"m 240 s, CV 1.00: sim -6.01 %, pred -6.78 %, ratio 0.886",point with the smallest ratio
+c14_offset_pp,m 30: 0.016-0.016; m 45: 0.035-0.035; m 60: 0.059-0.059; m 90: 0.117-0.117; m 120: 0.183-0.183; m 180: 0.330-0.330; m 240: 0.489-0.489,"periodic train below x*(ubar), per cent: P = (1 + abs_cv)/(1 + exc_cv) - 1 (its O(tau^-2) term; 1 + abs = (1 + exc)(1 + P))"
+c14_abs_ratio_all,0.953-2.152,"(<x_4>/x*_4 - 1)/prediction: includes the offset of the periodic train, so it is far from 1 where the prediction is small"
+c14_pred_max,"8.81 % at m 280 s, CV 1.10","largest predicted reduction on the map (m 25-280 s, CV 0-1.1)"
+c12_hek_slow_fill,tau 120: sim/asymptotic 0.374; tau 600: sim/asymptotic 0.744; tau 2400: sim/asymptotic 0.924,"p50/p65, case 0.141:0.14:0.95 (./c12_nonrenewal tau=120,600,2400 case=0.141:0.140:0.95 seed=2 out=results/c12_hek_slow_fill)"
+c12_hek_slow_ratio,tau 60: 0.258; tau 300: 0.589; tau 1200: 0.851; tau 4800: 0.963; tau 19200: 1.073,"p50/p65 simulation/asymptotic prediction, slowly modulated train"
+rd_K1_var_ratio,"tau 60: 1.000, 1.000, 1.000, 1.000; tau 300: 1.000, 1.000, 1.000, 1.000","Var x_4(d)/Var x_4(0) at a point, d = 1e-4, 1e-3, 1e-2, 1e-1"
+rd_K20wave_var_ratio,"tau 60: 0.983, 0.933, 0.741, 0.722; tau 300: 0.923, 0.610, 0.363, 0.406","Var x_4(d)/Var x_4(0) at a point, d = 1e-4, 1e-3, 1e-2, 1e-1"
+rd_K20mid_var_ratio,"tau 60: 0.574, 0.337, 0.165, 0.149; tau 300: 0.588, 0.198, 0.028, 0.026","Var x_4(d)/Var x_4(0) at a point, d = 1e-4, 1e-3, 1e-2, 1e-1"
+rd_K20indep_var_ratio,"tau 60: 0.368, 0.155, 0.082, 0.076; tau 300: 0.431, 0.097, 0.011, 0.013","Var x_4(d)/Var x_4(0) at a point, d = 1e-4, 1e-3, 1e-2, 1e-1"
+xstar_nodes_base,"CaS: 0.101, TAK1_TAB: 0.119, NEMO_IKK: 0.137, IkBa_release: 0.153, p50_p65: 0.167, TNFa: 0.617, p100: 0.617, Phenotype_can: 0.797","equilibrium x*_i(ubar) of the averaged cascade at the reference input (mu = 55 s, w = 5 s, Con = 10)"
+ref_D_nodes,"0.55, 0.55, 0.55, 0.55, 0.55, 0.05, 0.05, 0.02",deactivation inputs D_i = BASAL_D + b for nodes with an outgoing edge (src/cascade.hpp)
+ref_s0,0.3548,s_0 = S(D_0)
+ref_pulse,"m 60 s, q 2.381 s, ubar 0.0397, Du 0.0794 s (sigma_T 55 s), x4* 0.1665","reference square-pulse train (w = 5 s, mu = 55 s, C_on = 10): load, mean input, integrated variability, equilibrium of p50/p65"
+ref_up,0.4762,u_p = q/w with w = 5 s (equals S(C/(1+C)) at C = 10)
+c15_last_002,CV 0.24: 93 s (2.0 intervals); CV 0.38: 44 s (0.9 intervals); CV 0.59: 22 s (0.4 intervals); CV 0.67: 18 s (0.4 intervals),largest lag at which |C_u(t)/C_u(0)| is still 0.02; mean of 8 records of 400000 model time units
+c15_tail,"max |r| 0.0046-0.0059, median SE 0.0013-0.0015",largest |C_u(t)/C_u(0)| over the lags of 300-1500 s and the median pointwise standard error there (the maximum over many lags is about 4 SE)
+c15_envelope,"CV 0.24: 40 s (0.89 intervals, 5 lobes)","decay time of the envelope of the autocovariance (fit to one extremum per lobe), where at least three extrema exceed 3 SE; descriptive"
+c15_Du_integral,sigH 0.03: 0.0051 +- 0.0004 (cycles: 0.0044); sigH 0.05: 0.0128 +- 0.0008 (cycles: 0.0141); sigH 0.09: 0.0389 +- 0.0027 (cycles: 0.0338); sigH 0.12: 0.0539 +- 0.0032 (cycles: 0.0555),"Du from the integral of the autocovariance truncated at 1500 s (mean and SE of 8 records; truncation and centering bias not included) against the cycle-based value of c07, which comes from a separate record"
+c16_time_constants_ubar0.0397,chain 2.35-2.53 tau (2.3-2.5 min at tau = 60 s); outputs 8.03-10.36 tau (8.0-10.4 min),"1/lambda_i with lambda_i = (a_i + S(D_i))/tau at the equilibrium; chain = nodes 0-4, outputs = nodes 5-7"
+c16_time_constants_ubar0.0692,chain 2.26-2.36 tau (2.3-2.4 min at tau = 60 s); outputs 7.25-9.10 tau (7.3-9.1 min),"1/lambda_i with lambda_i = (a_i + S(D_i))/tau at the equilibrium; chain = nodes 0-4, outputs = nodes 5-7"

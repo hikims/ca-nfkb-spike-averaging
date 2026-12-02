@@ -1,0 +1,23 @@
+./c10_matched_load threads=12
+settings applied: tau=60,120,300,600 cond=A,B,C,D reps=32 ncyc=200000 hpulse=0.1 hoff=0.5 burn=20 cmin=15 threads=12 seed=1 q0=2.380952381
+sigma=0, RK4; seed of replicate r = seed + r (all tau, all conditions); periodic cases: 1 replicate
+cond,waveform,family,sigT,m,q,uoff,pulse_dur,pulse_steps,ubar,replicates
+A,square,periodic,0,60,2.380952381,0,5,50,0.03968253968,1
+A,wide,periodic,0,60,2.380952381,0,10,100,0.03968253968,1
+A,triangle,periodic,0,60,2.380952381,0,10,100,0.03968253968,1
+A,expdecay,periodic,0,60,2.380952381,0,15,150,0.03968253968,1
+A,square,gamma,27.5,60,2.380952381,0,5,50,0.03968253968,32
+A,wide,gamma,27.5,60,2.380952381,0,10,100,0.03968253968,32
+A,triangle,gamma,27.5,60,2.380952381,0,10,100,0.03968253968,32
+A,expdecay,gamma,27.5,60,2.380952381,0,15,150,0.03968253968,32
+A,square,gamma,55,60,2.380952381,0,5,50,0.03968253968,32
+A,wide,gamma,55,60,2.380952381,0,10,100,0.03968253968,32
+A,triangle,gamma,55,60,2.380952381,0,10,100,0.03968253968,32
+A,expdecay,gamma,55,60,2.380952381,0,15,150,0.03968253968,32
+B,square,gamma,55,60,2.380952381,0,5,50,0.03968253968,32 (runs of A/square/55 reused)
+B,square,invgauss,55,60,2.380952381,0,5,50,0.03968253968,32
+B,square,lognormal,55,60,2.380952381,0,5,50,0.03968253968,32
+C,square,gamma,27.5,60,1.180952381,0.02,5,50,0.03968253968,32
+C,square,gamma,55,60,1.180952381,0.02,5,50,0.03968253968,32
+D1,wide,gamma,110,120,4.761904762,0,10,100,0.03968253968,32
+D2,square,gamma,110,120,2.380952381,0,5,50,0.01984126984,32

@@ -1,0 +1,6 @@
+./c12_nonrenewal tau=60,300,1200,4800,19200 case=0.141:0.140:0.95,0.141:0.140:0 out=results/c12_hek_slow
+settings applied: tau=60,300,1200,4800,19200 case=0.141:0.14:0.95,0.141:0.14:0 mu=55 w=5 Con=10 reps=64 ncyc=400000 hmax=0.5 burn=20 nboot=1000 threads=32 seed=1; u_p=0.4761904762 ubar=0.03968253968
+sigma=0, RK4; seed of replicate r, case ic, tau it = seed*1000003 + 7919 r + 17 + 104729 ic + 15485863 it
+a,cvw,lam,pi,var_T,sig2inf,R,rho1,rho2,corr_time_s,Du,Du_ren,burn_cycles_min,Zbias,gen_mean_T,gen_var_T,gen_rho1,gen_rho2
+0.141,0.14,0.95,0.025,120.60877,2405.9297,19.9482,0.473705,0.45002,1200,0.063143784,0.0031653851,400,1.671e-06,54.9662,120.566,0.4741,0.4506
+0.141,0.14,0,0.5,120.60877,120.60877,1,0,0,60,0.0031653851,0.0031653851,20,8.376e-08,55.0007,120.496,0.0001,-0.0001

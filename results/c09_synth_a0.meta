@@ -1,0 +1,8 @@
+./c09_hek_renewal synth=1 syn_cv=0.3 syn_a=0 syn_phi=0.3 out=results/c09_synth_a0
+settings: events=data/hek293/events_canonical.csv table=data/hek293/segment_table.csv table2=data/hek293/m1_data_train_stats.csv B=2000 nboot=2000 seed=20261130 up=0.476190476 Lmult=2,4,8 minwin=2 minspk=10 width=obs boot=segment cvsplit=1 nsplit=22 cvmax=0 tol=1e-08 threads=8 out=results/c09_synth_a0
+SYNTHETIC INTERVALS: synth=1 syn_cv=0.3 syn_a=0 syn_phi=0.3 syn_drift=0
+events 6060 in 196 (train, file) groups, 0 groups with < 10 spikes dropped; segments 196, used 196, ISIs 5864
+detrended train (item 4): 0 intervals in 0 segments shorter than the pulse, lengthened to the pulse width
+calibration mode (synth=1): synthetic intervals, table check skipped
+conventions: rho_k = Pearson correlation of lagged pairs; sd with ddof 1 (also for the detrended ISIs, as in the table); pooled weights = number of pairs; intervals = 2.5 and 97.5 % bootstrap percentiles over segments; p = two-sided permutation p-value
+run time 0.16 s

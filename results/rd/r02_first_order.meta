@@ -1,0 +1,2 @@
+./r02_rd_first_order tau=60,120,300 d=0,1e-4,1e-3,1e-2,1e-1 reps=32 ncyc=60000 threads=14
+settings: K=20 Nd=101 fam=gamma cv=1 mu=55 w=5 Con=10 reps=32 ncyc=60000 h=1 burn=20 zN=0.52 wN=0.1 nboot=1000 seed=5; ub=0.039683 Du=0.079391

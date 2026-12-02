@@ -1,0 +1,13 @@
+# compiled programs
+/c[0-9][0-9]_*
+/r[0-9][0-9]_*
+/external/m1_noiseform_sde
+# large files that the programs regenerate (see README: "What is stored")
+/results/ca_traces/
+/results/rd/*.bin
+# figures and tables written by the scripts
+/figure/
+/tables/
+/logs/
+__pycache__/
+.DS_Store

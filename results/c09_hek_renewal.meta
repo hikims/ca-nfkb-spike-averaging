@@ -1,0 +1,12 @@
+./c09_hek_renewal
+settings: events=data/hek293/events_canonical.csv table=data/hek293/segment_table.csv table2=data/hek293/m1_data_train_stats.csv B=2000 nboot=2000 seed=20261130 up=0.476190476 Lmult=2,4,8 minwin=2 minspk=10 width=obs boot=segment cvsplit=1 nsplit=22 cvmax=0 tol=1e-08 threads=8 out=results/c09_hek_renewal
+events 6060 in 196 (train, file) groups, 0 groups with < 10 spikes dropped; segments 196, used 196, ISIs 5864
+detrended train (item 4): 8 intervals in 2 segments shorter than the pulse, lengthened to the pulse width
+check data/hek293/segment_table.csv
+  segments here 196, table rows (n >= 10) 196, matched 196 -> OK
+  max |dev|: n 0, Tav 5.68e-14, CV_raw 8.88e-16, CV_detr 4.44e-16, serial_raw 6.66e-16, serial_detr 1.89e-15, corr_isi_amp_raw 3.33e-16, corr_detr 3.72e-15
+check data/hek293/m1_data_train_stats.csv
+  segments here 196, table rows (n >= 10) 196, matched 196 -> OK
+  max |dev|: n 0, Tav 5.68e-14, CV_raw 8.88e-16, CV_detr 4.44e-16, serial_raw 6.66e-16, serial_detr 1.92e-15, corr_isi_amp_raw 4.44e-16, corr_detr 3.66e-15
+conventions: rho_k = Pearson correlation of lagged pairs; sd with ddof 1 (also for the detrended ISIs, as in the table); pooled weights = number of pairs; intervals = 2.5 and 97.5 % bootstrap percentiles over segments; p = two-sided permutation p-value
+run time 0.18 s

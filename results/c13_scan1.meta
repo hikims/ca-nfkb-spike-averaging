@@ -1,0 +1,17 @@
+program=c13_hek_drift
+events=data/hek293/events_canonical.csv
+segments=196
+segments_short=104
+segments_long=92
+minspk=10
+nsplit=22
+B=2000
+Bsyn=300
+nboot=2000
+nrep=300
+seed=20261130
+threads=32
+families=ren,fast:0.1,fast:0.2,slow:0.5:0.9,slow:0.3:0.95,slow:0.5:0.95,slow:0.7:0.95,slow:0.5:0.97,slow:0.7:0.97,sin:0.5:2,sin:0.6:2,sin:0.7:2,sin:0.6:3,per:0.5:10:40,per:0.6:10:40,per:0.5:15:60,per:0.6:15:60,per:0.7:15:60,per:0.6:20:80,per:0.7:20:80,per:0.8:20:80,per:0.7:30:120,per:0.9:30:120
+check_c09_rho_raw=0.348718,0.345686,0.311367,0.287389,0.263089
+check_c09_rho_detrended=0.168369,0.153993,0.112497,0.088412,0.054897
+seconds=33.7
